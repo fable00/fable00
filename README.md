@@ -15,9 +15,7 @@
 
 <br/>
 
-<table>
-<tr>
-<td valign="top">
+<img align="right" width="280" src="https://i.pinimg.com/originals/79/3e/fd/793efdb022838443280c69de39ca3d91.gif" alt="Cyberpunk Vibe" />
 
 Backend engineer focused on **APIs, message queues and microservices** that stay correct under load.
 
@@ -27,12 +25,7 @@ I'm deliberately studying **Rust** through personal projects — systems program
 
 Computer Engineering student at Univesp (2029), Systems Analysis and Development technician (Etec, 2023). Fluent English, async-friendly, with good overlap with US/EU mornings.
 
-</td>
-<td valign="top" width="280">
-<img src="https://i.pinimg.com/originals/79/3e/fd/793efdb022838443280c69de39ca3d91.gif" width="260px" alt="Cyberpunk Vibe" />
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 ---
 
