@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=VT323&weight=400&size=35&pause=1000&color=50FA7B&center=true&vCenter=true&width=560&lines=System.init(%22Saymon%22);Loading+modules...;%3E+Backend+%2F+Systems+Engineer;%3E+Message-Driven+Systems;%3E+Rust+(studying)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=VT323&weight=400&size=35&pause=1000&color=50FA7B&center=true&vCenter=true&width=560&lines=System.init(%22Saymon%22);Loading+modules...;%3E+Backend+%2F+Systems+Engineer;%3E+Message-Driven+Systems;%3E+Studying+Rust..." alt="Typing SVG" />
   </a>
 </div>
 
@@ -15,15 +15,15 @@
 
 <br/>
 
-<img align="right" src="https://i.pinimg.com/originals/79/3e/fd/793efdb022838443280c69de39ca3d91.gif" width="280px" alt="Cyberpunk Vibe" style="border-radius: 8px; margin-left: 16px;" hspace="16" />
+<img align="right" width="280" src="https://i.pinimg.com/originals/79/3e/fd/793efdb022838443280c69de39ca3d91.gif" alt="Cyberpunk Vibe" />
 
-> Backend engineer focused on **APIs, message queues and microservices** that stay correct under load.
->
-> **TypeScript / Node.js / NestJS** is my main stack, with **C#/.NET** as a second one. Today I work in R&D building production microservices with **RabbitMQ** (100+ merged pull requests); before that, I interned at **IBM** working with **IBM MQ and mainframe messaging**, after starting out in DevOps/full-stack at Stack2u.
->
-> I'm deliberately studying **Rust** through personal projects — systems programming, concurrency and performance are where I want to grow next.
->
-> Computer Engineering student at Univesp (2029), Systems Analysis and Development technician (Etec, 2023). Fluent English, async-friendly, with good overlap with US/EU mornings.
+Backend engineer focused on **APIs, message queues and microservices** that stay correct under load.
+
+**TypeScript / Node.js / NestJS** is my main stack, with **C#/.NET** as a second one. Today I work in R&D building production microservices with **RabbitMQ** (100+ merged pull requests); before that, I interned at **IBM** working with **IBM MQ and mainframe messaging**, after starting out in DevOps/full-stack at Stack2u.
+
+I'm deliberately studying **Rust** through personal projects — systems programming, concurrency and performance are where I want to grow next.
+
+Computer Engineering student at Univesp (2029), Systems Analysis and Development technician (Etec, 2023). Fluent English, async-friendly, with good overlap with US/EU mornings.
 
 <br clear="right"/>
 
@@ -47,7 +47,7 @@
 
 ### 🔭 Featured Process: Voice Memo
 
-<img align="right" src="https://i.pinimg.com/originals/fb/bc/d9/fbbcd9555df3560f8ba65388c3778963.gif" width="180px" style="margin-left: 16px;" hspace="16" />
+<img align="right" src="https://i.pinimg.com/originals/fb/bc/d9/fbbcd9555df3560f8ba65388c3778963.gif" width="165px" />
 
 An AI-powered audio transcription service I designed and built end to end, with a **containerized modular architecture**.
 
