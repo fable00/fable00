@@ -15,17 +15,24 @@
 
 <br/>
 
-<img align="right" src="https://i.pinimg.com/originals/79/3e/fd/793efdb022838443280c69de39ca3d91.gif" width="260px" alt="Cyberpunk Vibe" />
+<table>
+<tr>
+<td valign="top">
 
-> Backend engineer focused on **APIs, message queues and microservices** that stay correct under load.
->
-> **TypeScript / Node.js / NestJS** is my main stack, with **C#/.NET** as a second one. Today I work in R&D building production microservices with **RabbitMQ** (100+ merged pull requests); before that, I interned at **IBM** working with **IBM MQ and mainframe messaging**, after starting out in DevOps/full-stack at Stack2u.
->
-> I'm deliberately studying **Rust** through personal projects — systems programming, concurrency and performance are where I want to grow next.
->
-> Computer Engineering student at Univesp (2029), Systems Analysis and Development technician (Etec, 2023). Fluent English, async-friendly, with good overlap with US/EU mornings.
+Backend engineer focused on **APIs, message queues and microservices** that stay correct under load.
 
-<br clear="right"/>
+**TypeScript / Node.js / NestJS** is my main stack, with **C#/.NET** as a second one. Today I work in R&D building production microservices with **RabbitMQ** (100+ merged pull requests); before that, I interned at **IBM** working with **IBM MQ and mainframe messaging**, after starting out in DevOps/full-stack at Stack2u.
+
+I'm deliberately studying **Rust** through personal projects — systems programming, concurrency and performance are where I want to grow next.
+
+Computer Engineering student at Univesp (2029), Systems Analysis and Development technician (Etec, 2023). Fluent English, async-friendly, with good overlap with US/EU mornings.
+
+</td>
+<td valign="top" width="280">
+<img src="https://i.pinimg.com/originals/79/3e/fd/793efdb022838443280c69de39ca3d91.gif" width="260px" alt="Cyberpunk Vibe" />
+</td>
+</tr>
+</table>
 
 ---
 
