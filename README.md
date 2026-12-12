@@ -15,7 +15,7 @@
 
 <br/>
 
-<img align="right" src="https://i.pinimg.com/originals/79/3e/fd/793efdb022838443280c69de39ca3d91.gif" width="280px" alt="Cyberpunk Vibe" style="border-radius: 8px;" />
+<img align="right" src="https://i.pinimg.com/originals/79/3e/fd/793efdb022838443280c69de39ca3d91.gif" width="280px" alt="Cyberpunk Vibe" style="border-radius: 8px; margin-left: 16px;" hspace="16" />
 
 > Backend engineer focused on **APIs, message queues and microservices** that stay correct under load.
 >
@@ -47,7 +47,7 @@
 
 ### 🔭 Featured Process: Voice Memo
 
-<img align="right" src="https://i.pinimg.com/originals/fb/bc/d9/fbbcd9555df3560f8ba65388c3778963.gif" width="180px" />
+<img align="right" src="https://i.pinimg.com/originals/fb/bc/d9/fbbcd9555df3560f8ba65388c3778963.gif" width="180px" style="margin-left: 16px;" hspace="16" />
 
 An AI-powered audio transcription service I designed and built end to end, with a **containerized modular architecture**.
 
